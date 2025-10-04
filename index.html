@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensivemen Security Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0d0d0d;
+      color: #f1f1f1;
+    }
+    header {
+      background: linear-gradient(90deg, #111, #222);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      color: #d4af37;
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+    .hero {
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1593642532400-2682810df593') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      flex-direction: column;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+    .hero button {
+      padding: 12px 30px;
+      background: #d4af37;
+      border: none;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #b18e2f;
+    }
+    section {
+      padding: 60px 10%;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+      border: 1px solid #333;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: #d4af37;
+    }
+    .card h3 {
+      color: #d4af37;
+    }
+    .about {
+      text-align: center;
+      line-height: 1.6;
+    }
+    .contact {
+      text-align: center;
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: 20px auto;
+    }
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+    }
+    .contact button {
+      background: #d4af37;
+      padding: 12px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      background: #111;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    a {
+      color: #d4af37;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Defensivemen Security Services</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Protecting What Matters Most</h2>
+    <p>Professional Security & Assistance Services</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Get Protected</button>
+  </div>
+
+  <section id="services">
+    <h2 style="text-align:center; color:#d4af37;">Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Gunmen</h3><p>Trained armed professionals for maximum safety.</p></div>
+      <div class="card"><h3>Bodyguards</h3><p>Personal protection tailored to your lifestyle.</p></div>
+      <div class="card"><h3>Bouncers</h3><p>Event & club security ensuring peace & order.</p></div>
+      <div class="card"><h3>Security Guards</h3><p>24/7 property and asset protection services.</p></div>
+      <div class="card"><h3>Housekeeping</h3><p>Trusted helpers to maintain clean spaces.</p></div>
+      <div class="card"><h3>Personal Assistance</h3><p>Professional aides for day-to-day needs.</p></div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 style="color:#d4af37;">About Us</h2>
+    <p>At Defensivemen Security Services, we provide highly trained professionals for your safety and support needs. With years of expertise in security and personal assistance, we ensure trust, discretion, and excellence in every service.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 style="color:#d4af37;">Contact Us</h2>
+    <p>Email: <a href="mailto:defensivemenscrtysrvcs@gmail.com">defensivemenscrtysrvcs@gmail.com</a></p>
+    <p>Phone: 
+      <a href="tel:08362303705">08362303705</a>, 
+      <a href="tel:9148941318">9148941318</a>, 
+      <a href="tel:8217240478">8217240478</a>
+    </p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Defensivemen Security Services | Email: <a href="mailto:defensivemenscrtysrvcs@gmail.com">defensivemenscrtysrvcs@gmail.com</a> | Phone: 
+      <a href="tel:08362303705">08362303705</a>, 
+      <a href="tel:9148941318">9148941318</a>, 
+      <a href="tel:8217240478">8217240478</a>
+    </p>
+  </footer>
+</body>
+</html>
